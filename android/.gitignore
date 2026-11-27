@@ -11,3 +11,6 @@ GeneratedPluginRegistrant.java
 key.properties
 **/*.keystore
 **/*.jks
+echo "build/" > .gitignore
+echo ".dart_tool/" >> .gitignore
+echo ".idea/" >> .gitignore
